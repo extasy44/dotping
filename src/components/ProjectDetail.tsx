@@ -45,7 +45,30 @@ function ProjectDetail({ project }: ProjectDetailProps): React.JSX.Element {
         <p className='case-description'>{project.description}</p>
       </header>
 
-      {images.length > 0 && (
+      {images.length > 1 && (
+        <section className='case-gallery' aria-label='Project images'>
+          <button className='gallery-preview image-button' type='button' onClick={() => openViewer(selectedIndex)} aria-label='Enlarge selected image'>
+            <img src={images[selectedIndex]} alt={imageLabel(selectedIndex)} decoding='async' />
+            <span className='expand-icon' aria-hidden='true'>↗</span>
+          </button>
+          <div className='gallery-controls'>
+            <div className='thumbnails' role='group' aria-label='Choose a gallery image'>
+              {images.map((image, index) => (
+                <button key={image} type='button' aria-pressed={selectedIndex === index} aria-label={`Show image ${index + 1}`} onClick={() => setSelectedIndex(index)}>
+                  <img src={image} alt='' loading='lazy' decoding='async' />
+                </button>
+              ))}
+            </div>
+            <p className='work-count gallery-count' aria-live='polite'>{selectedIndex + 1} / {images.length}</p>
+            <div className='arrow-buttons'>
+              <button type='button' aria-label='Previous gallery image' onClick={() => setSelectedIndex((index) => nextIndex(index, -1))}>←</button>
+              <button type='button' aria-label='Next gallery image' onClick={() => setSelectedIndex((index) => nextIndex(index, 1))}>→</button>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {images.length === 1 && (
         <button className='case-cover image-button' type='button' onClick={() => openViewer(0)} aria-label='Enlarge project cover'>
           <img src={images[0]} alt={project.title} decoding='async' />
           <span className='expand-icon' aria-hidden='true'>↗</span>
@@ -70,32 +93,6 @@ function ProjectDetail({ project }: ProjectDetailProps): React.JSX.Element {
           <div><h3>Outcome</h3><p>{project.results}</p></div>
         </div>
       </section>
-
-      {images.length > 1 && (
-        <section className='section case-gallery' aria-labelledby='gallery-title'>
-          <div className='work-heading'>
-            <h2 id='gallery-title' className='section-title'>Gallery</h2>
-            <p className='work-count' aria-live='polite'>{selectedIndex + 1} / {images.length}</p>
-          </div>
-          <button className='gallery-preview image-button' type='button' onClick={() => openViewer(selectedIndex)} aria-label='Enlarge selected image'>
-            <img src={images[selectedIndex]} alt={imageLabel(selectedIndex)} loading='lazy' decoding='async' />
-            <span className='expand-icon' aria-hidden='true'>↗</span>
-          </button>
-          <div className='gallery-controls'>
-            <div className='thumbnails' role='group' aria-label='Choose a gallery image'>
-              {images.map((image, index) => (
-                <button key={image} type='button' aria-pressed={selectedIndex === index} aria-label={`Show image ${index + 1}`} onClick={() => setSelectedIndex(index)}>
-                  <img src={image} alt='' loading='lazy' decoding='async' />
-                </button>
-              ))}
-            </div>
-            <div className='arrow-buttons'>
-              <button type='button' aria-label='Previous gallery image' onClick={() => setSelectedIndex((index) => nextIndex(index, -1))}>←</button>
-              <button type='button' aria-label='Next gallery image' onClick={() => setSelectedIndex((index) => nextIndex(index, 1))}>→</button>
-            </div>
-          </div>
-        </section>
-      )}
 
       {images.length > 0 && (
         <dialog
