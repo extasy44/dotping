@@ -1,7 +1,9 @@
-import { contactInfo, getProjectBySlug } from '../data/portfolio-data';
+import { contactInfo, projects } from '../data/portfolio-data';
 
-const featuredSlugs = ['shaina', 'mworld-publication', 'the-mall25', 'top5floors'];
-const featured = featuredSlugs.flatMap((slug) => getProjectBySlug(slug) ?? []).filter((project) => project.imageUrl);
+const featured = projects
+  .filter((project) => project.imageUrl && project.year)
+  .sort((a, b) => Number(b.year) - Number(a.year))
+  .slice(0, 4);
 const clients = ['Property Council of Australia', 'Yarra & Co', 'Fischer Plastic Products', 'SlumberCare Bedding', 'First National Real Estate', 'SP Jain', 'MWorld'];
 
 function Hero(): React.JSX.Element {
