@@ -20,7 +20,7 @@ export async function getPortfolioData() {
 
 // Legacy exports - these will be deprecated
 export const logoInfo = {
-  imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/JB.png',
+  imageUrl: '/assets/JB.png',
   alt: 'JB Creative Designer Logo',
   title: 'Creative Designer',
   subtitle: 'Brand Identity & Digital Design',
@@ -127,7 +127,7 @@ export const projects = [
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/SA_Website.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Landscape_Brochure.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Landscape_Brochure_2.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Landscape_Brochure_2 - 1.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Landscape_Brochure_2-1.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/flyer2.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/flyer.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Box-design.jpg',
@@ -206,7 +206,6 @@ export const projects = [
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Website_subpage2.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Square_Brochure.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Square_Brochure_internal.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Square_document-1.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Guarantee-card.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Letterhead-business-card.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/envelop.jpg',
@@ -442,7 +441,6 @@ export const projects = [
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/ConnectLabs_Process.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/ConnectLabs_Services.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Blog_Concept.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Blog_Bundle - page.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/PCA-System-of-Record.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Playbook.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/proposal-book.jpg',
@@ -495,8 +493,8 @@ export const projects = [
       'This project involved creating a full brand identity for Hock-Tech and designing, developing, and launching a fully functional e-commerce website. The work included BI & CI development, logo design, color palette, typography, and visual elements to ensure a consistent brand experience. The online shop featured product pages, shopping cart, checkout system, and responsive design to provide an optimal user experience across devices. Additionally, product photography and marketing materials were produced to effectively support the brand and online store.',
     imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/logo2.jpg',
     images: [
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/2019/08/logo-1.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/2019/08/ebay_pagedesign.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/logo-1.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/ebay_pagedesign.jpg',
     ],
     category: ['BI & CI', 'UX & UI', 'WEB'],
     year: '2015',
@@ -544,7 +542,6 @@ export const projects = [
     imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/books_series.jpg',
     images: [
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/books_series.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/MWorld-Book-Covers.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/book_fangs.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/books_sleep.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/MWorld_DBS.jpg',
@@ -677,7 +674,7 @@ export const projects = [
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Zen_banner.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Zen_SIGNAGE.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Zen_Tri-fold-leaflet.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Zen_ZEN_Uniform.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/ZEN_Uniform.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/ZenT-Shirt-uniform_Back.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Zen_SIGNAGE_photo.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/melton.jpeg',
@@ -737,7 +734,6 @@ export const projects = [
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/tuloan_box.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/tuloan-gift-box.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/tuloan_Envelope.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Shopping-Bag.jpg',
       'https://d3qyzk1t4w1lja.cloudfront.net/Images/Tuloan-website.jpg',
     ],
 
@@ -787,11 +783,9 @@ export const projects = [
       'A branding and corporate identity project for TEN Matsuri, focusing on designing the logo, signage, and business cards to create a cohesive brand identity.',
     longDescription:
       'The TEN Matsuri project involved developing a complete corporate identity package, including logo design, signage, and business cards. The goal was to establish a strong and memorable brand presence that reflects the cultural and festive essence of TEN Matsuri. Special attention was given to typography, color palette, and visual elements to ensure all assets were cohesive and visually engaging across different mediums.',
-    imageUrl: 'https://dotpingdesign.com/wp-content/uploads/2019/08/logo.jpg',
+    imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/LOGO.jpg',
     images: [
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/logo.jpg',
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/TEN-Matsuri-Posters.jpg',
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/TEN-Matsuri-Signage.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/LOGO.jpg',
     ],
     category: ['BI & CI', 'Signage'],
     year: '2025',
@@ -815,11 +809,9 @@ export const projects = [
       'A UX & UI design project for The mall25, focused on creating an intuitive and visually appealing digital shopping experience in collaboration with e-commerce developers.',
     longDescription:
       'The The mall25 project involved designing the user experience and interface for an online retail platform. The focus was on enhancing usability, streamlining navigation, and creating visually engaging screens that improve customer interaction and satisfaction. Wireframes, prototypes, and high-fidelity mockups were developed to test and refine user flows, working closely in collaboration with e-commerce developers to ensure seamless integration and functionality.',
-    imageUrl: 'https://dotpingdesign.com/wp-content/uploads/2019/08/Themall25_Web.jpg',
+    imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/Themall25_Web.jpg',
     images: [
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/Themall25_Web.jpg',
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/TheMall25-Mobile.jpg',
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/TheMall25-Ecommerce.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Themall25_Web.jpg',
     ],
     category: ['UX & UI', 'WEB'],
     year: '2025',
@@ -843,11 +835,9 @@ export const projects = [
       'A branding and corporate identity project for the Taekwon-Kumdo Australia Association, focusing on designing the logo, signage, and business cards.',
     longDescription:
       'The project involved creating a cohesive corporate identity for the Taekwon-Kumdo Australia Association, including logo design, signage, and business cards. The goal was to represent the discipline, tradition, and dynamic spirit of Taekwon-Kumdo while ensuring the brand is visually consistent across all materials. Typography, color palette, and symbolic elements were carefully selected to reflect the martial art’s cultural heritage and values.',
-    imageUrl: 'https://dotpingdesign.com/wp-content/uploads/2019/08/Taekwon-Kumdo-Australia-Association_logo.jpg',
+    imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/Taekwon-Kumdo-Australia-Association_logo.jpg',
     images: [
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/Taekwon-Kumdo-Australia-Association_logo.jpg',
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/Taekwon-Kumdo-Packaging.jpg',
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/Taekwon-Kumdo-Materials.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Taekwon-Kumdo-Australia-Association_logo.jpg',
     ],
     category: ['BI & CI', 'Package', 'Printing'],
     year: '2025',
@@ -871,11 +861,9 @@ export const projects = [
       'A UX & UI concept design project for SPjain, focusing on creating innovative user interfaces and improving user experience for the digital platform.',
     longDescription:
       'The SPjain project involved developing concept designs for the university’s digital platform, including web and mobile interfaces. The aim was to explore modern UX/UI approaches that enhance usability, engagement, and accessibility. Wireframes, prototypes, and interactive mockups were created to test and refine user flows, ensuring that the final design concepts are both visually appealing and functionally intuitive.',
-    imageUrl: 'https://dotpingdesign.com/wp-content/uploads/2019/08/spjain.jpg',
+    imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/spjain.jpg',
     images: [
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/spjain.jpg',
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/SPjain-Dashboard.jpg',
-      'https://dotpingdesign.com/wp-content/uploads/2019/08/SPjain-Mobile.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/spjain.jpg',
     ],
     category: ['UX & UI', 'WEB'],
     year: '2025',
