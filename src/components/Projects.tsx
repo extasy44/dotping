@@ -56,7 +56,6 @@ function Projects(): React.JSX.Element {
               <a href={`/project/${project.slug}`}>
                 <span className='index-title'>{project.title}</span>
                 <span className='index-meta'>{[project.category].flat().join(' · ')}</span>
-                <span className='index-year'>{project.year}</span>
               </a>
             </li>
           ))}
