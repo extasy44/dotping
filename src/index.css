@@ -363,8 +363,9 @@ button { cursor: pointer; }
 .case-process > div { border-top: 1px solid var(--rule); padding-top: 1rem; }
 .case-process h3 {
   margin-bottom: .5rem;
-  font-family: var(--display);
-  font-size: 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -.015em;
 }
 .case-process p { color: var(--muted); line-height: 1.65; }
 
