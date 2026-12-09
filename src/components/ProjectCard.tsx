@@ -20,11 +20,8 @@ function ProjectCard({ project, eager = false }: ProjectCardProps): React.JSX.El
         </div>
 
         <div className='project-caption'>
-          <div>
-            <h3 id={`title-${project.slug}`}>{project.title}</h3>
-            <p>{categories}</p>
-          </div>
-          <span className='project-arrow' aria-hidden='true'>↗</span>
+          <h3 id={`title-${project.slug}`}>{project.title}</h3>
+          <p>{categories}</p>
         </div>
       </a>
     </article>
