@@ -309,6 +309,12 @@ button { cursor: pointer; }
 }
 
 .contact-layout .text-link { margin-top: 1.15rem; }
+.contact-email {
+  font-size: clamp(1.4rem, 2.6vw, 2.25rem);
+  font-weight: 600;
+  letter-spacing: -.02em;
+  overflow-wrap: anywhere;
+}
 .contact-form { display: grid; gap: 1rem; }
 .contact-form label { display: grid; gap: .4rem; font-size: .9rem; font-weight: 600; }
 .contact-form input, .contact-form textarea {
@@ -458,6 +464,10 @@ body:has(.image-viewer[open]) { overflow: hidden; }
   .project-index a { grid-template-columns: minmax(0, 1fr) auto; }
   .index-meta { grid-row: 2; }
   .project-grid, .more-work .project-grid { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {

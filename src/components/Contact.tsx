@@ -14,7 +14,7 @@ function Contact(): React.JSX.Element {
       <div>
         <h2 className='section-title'>Get in touch</h2>
         <p className='body-copy'>{contactInfo.availability} · {contactInfo.location}</p>
-        <a className='text-link' href={`mailto:${contactInfo.email}`}>{contactInfo.email} <span aria-hidden='true'>↗</span></a>
+        <a className='text-link contact-email' href={`mailto:${contactInfo.email}`}>{contactInfo.email} <span aria-hidden='true'>↗</span></a>
       </div>
       <form className='contact-form' onSubmit={handleSubmit}>
         <label>Name <input name='name' autoComplete='name' required /></label>
