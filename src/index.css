@@ -162,13 +162,9 @@ button { cursor: pointer; }
 }
 
 .hero h1 {
-  max-width: 10ch;
-  margin-top: 1rem;
-  font-size: clamp(3.5rem, 8.6vw, 9rem);
-  line-height: .96;
+  font-size: clamp(3.25rem, 8vw, 6rem);
+  line-height: .95;
 }
-
-.hero h1 em { color: var(--accent); font-weight: inherit; }
 
 .hero-intro {
   max-width: 28ch;
