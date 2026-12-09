@@ -20,7 +20,7 @@ export async function getPortfolioData() {
 
 // Legacy exports - these will be deprecated
 export const logoInfo = {
-  imageUrl: '/assets/JB.png',
+  imageUrl: '/images/jiyun-bang-logo.png',
   alt: 'JB Creative Designer Logo',
   title: 'Creative Designer',
   subtitle: 'Brand Identity & Digital Design',
@@ -36,17 +36,14 @@ export const projects = [
       'A comprehensive UX/UI design project for the Property Council of Australia, focusing on creating an intuitive resource platform for property industry professionals.',
     longDescription:
       'This project involved designing a comprehensive digital platform for the Property Council of Australia, focusing on creating an intuitive resource hub for property industry professionals. The design emphasizes clean navigation, accessible information architecture, and user-centered design principles to help professionals access critical industry resources efficiently.',
-    imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/Resource-page2.jpg',
+    imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/Property%20Council%20of%20Australia/Property%20Council%20of%20Australia_Website.jpg',
     images: [
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Handoverbook_Cover.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Handoverbook2-copy.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Handoverbook1.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Google_Ads.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Banner.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/UI.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/UI2.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Industry-Campaign_Homepage_Final.jpg',
-      'https://d3qyzk1t4w1lja.cloudfront.net/Images/PCA-Diversity-Our-Women-Leaders2.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Property%20Council%20of%20Australia/Property%20Council%20of%20Australia_Brochure_Cover.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Property%20Council%20of%20Australia/Property%20Council%20of%20Australia_Brochure_Internel%20page%201.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Property%20Council%20of%20Australia/Property%20Council%20of%20Australia_Brochure_Internel%20page%202.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Property%20Council%20of%20Australia/Property%20Council%20of%20Australia_Campaign.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Property%20Council%20of%20Australia/Property%20Council%20of%20Australia_UI.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/Property%20Council%20of%20Australia/Property%20Council%20of%20Australia_Website.jpg',
     ],
     category: ['UX & UI', 'WEB'],
     year: '2020',

@@ -13,7 +13,7 @@ function Navigation({ currentPage }: NavigationProps): React.JSX.Element {
     <header className='site-header'>
       <div className='site-container header-inner'>
         <a className='wordmark' href={isHome ? '#hero' : '/'} aria-label='Jiyun Bang, home'>
-          <img src='/JB_Favicon.svg' width='30' height='30' alt='' />
+          <img src='/images/jiyun-bang-mark.svg' width='30' height='30' alt='' />
           <span>Jiyun Bang</span>
         </a>
 

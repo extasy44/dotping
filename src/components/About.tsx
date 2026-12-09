@@ -4,7 +4,7 @@ function About(): React.JSX.Element {
   return (
     <section id='about' className='section about-section'>
       <div className='site-container about-layout'>
-        <img src='/assets/designer%20desk.png' alt='Designer’s desk' loading='lazy' decoding='async' />
+        <img src='/images/designer-desk.png' alt='Designer’s desk' loading='lazy' decoding='async' />
 
         <div>
           <h2 className='section-title'>About Jiyun</h2>
