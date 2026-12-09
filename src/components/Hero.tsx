@@ -27,7 +27,7 @@ function Hero(): React.JSX.Element {
 
       <ul className='hero-reel' aria-label='Featured projects'>
         {featured.map((project, index) => (
-          <li key={project.id}>
+          <li key={project.id} style={{ '--i': index } as React.CSSProperties}>
             <a href={`/project/${project.slug}`}>
               <img src={project.imageUrl} alt='' loading={index < 2 ? 'eager' : 'lazy'} decoding='async' />
               <span className='hero-reel-caption'>

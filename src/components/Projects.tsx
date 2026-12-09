@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import ProjectCard from './ProjectCard';
 import { projects } from '../data/portfolio-data';
 
@@ -10,6 +10,17 @@ function Projects(): React.JSX.Element {
   const [showAll, setShowAll] = useState(false);
   const [category, setCategory] = useState('All');
   const [view, setView] = useState<'grid' | 'index'>('grid');
+  const preview = useRef<HTMLImageElement>(null);
+
+  function showPreview(image: string) {
+    if (!preview.current || !image) return;
+    preview.current.src = image;
+    preview.current.dataset.visible = 'true';
+  }
+
+  function hidePreview() {
+    if (preview.current) delete preview.current.dataset.visible;
+  }
   const filtered = category === 'All' ? projects : projects.filter((project) => project.category.includes(category));
   const displayed = showAll || view === 'index' ? filtered : filtered.slice(0, initialProjectCount);
 
@@ -46,14 +57,19 @@ function Projects(): React.JSX.Element {
       {view === 'grid' ? (
         <div className='project-grid' id='project-list'>
           {displayed.map((project, index) => (
-            <ProjectCard key={project.id} project={project} eager={index < 2} />
+            <ProjectCard key={project.id} project={project} eager={index < 3} />
           ))}
         </div>
       ) : (
-        <ul className='project-index' id='project-list'>
+        <ul
+          className='project-index'
+          id='project-list'
+          onMouseMove={(event) => preview.current?.style.setProperty('translate', `${event.clientX}px ${event.clientY}px`)}
+          onMouseLeave={hidePreview}
+        >
           {displayed.map((project) => (
             <li key={project.id}>
-              <a href={`/project/${project.slug}`}>
+              <a href={`/project/${project.slug}`} onMouseEnter={() => showPreview(project.imageUrl)} onFocus={hidePreview}>
                 <span className='index-title'>{project.title}</span>
                 <span className='index-meta'>{[project.category].flat().join(' · ')}</span>
               </a>
@@ -61,6 +77,7 @@ function Projects(): React.JSX.Element {
           ))}
         </ul>
       )}
+      <img ref={preview} className='index-preview' alt='' aria-hidden='true' />
 
       {view === 'grid' && filtered.length > initialProjectCount && (
         <button
