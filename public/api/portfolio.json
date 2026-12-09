@@ -10,6 +10,7 @@
       "id": 1,
       "title": "Property Council of Australia",
       "slug": "property-council-australia",
+      "youtubeVideoId": "AJlKOltbHTU",
       "description": "A comprehensive UX/UI design project for the Property Council of Australia, focusing on creating an intuitive resource platform for property industry professionals.",
       "longDescription": "This project involved designing a comprehensive digital platform for the Property Council of Australia, focusing on creating an intuitive resource hub for property industry professionals. The design emphasizes clean navigation, accessible information architecture, and user-centered design principles to help professionals access critical industry resources efficiently.",
       "imageUrl": "https://d3qyzk1t4w1lja.cloudfront.net/Images/Property%20Council%20of%20Australia/Property%20Council%20of%20Australia_Website.jpg",
@@ -31,6 +32,42 @@
       "challenges": "Creating an intuitive navigation system for complex industry resources while maintaining accessibility standards.",
       "solutions": "Implemented card-based layout with clear categorization and search functionality.",
       "results": "The client was satisfied, and it was expected that user engagement would increase and become more active."
+    },
+    {
+      "id": 33,
+      "title": "Yarra & Co",
+      "slug": "yarra-and-co",
+      "youtubeVideoId": "sf-J5K6pEkQ",
+      "description": "Brand and digital design for Yarra & Co.",
+      "longDescription": "A selection of Yarra & Co work across brand stationery, coffee products, packaging, shop interiors, web and digital advertising.",
+      "imageUrl": "https://d3qyzk1t4w1lja.cloudfront.net/Images/YARRA_%26_CO/YARRA_%26_CO._coffee_products.jpg",
+      "images": [
+        "https://d3qyzk1t4w1lja.cloudfront.net/Images/YARRA_%26_CO/YARRA_%26_CO._brand_stationery.jpg",
+        "https://d3qyzk1t4w1lja.cloudfront.net/Images/YARRA_%26_CO/YARRA_%26_CO._coffee_products.jpg",
+        "https://d3qyzk1t4w1lja.cloudfront.net/Images/YARRA_%26_CO/Yarra%26CO_Package.jpg",
+        "https://d3qyzk1t4w1lja.cloudfront.net/Images/YARRA_%26_CO/Yarra%26CO_Shop_interior.jpg",
+        "https://d3qyzk1t4w1lja.cloudfront.net/Images/YARRA_%26_CO/Yarra%26CO_Web.jpg",
+        "https://d3qyzk1t4w1lja.cloudfront.net/Images/YARRA_%26_CO/Yarra%26CO_coffee_cups_and_merchandise.jpg",
+        "https://d3qyzk1t4w1lja.cloudfront.net/Images/YARRA_%26_CO/Yarra%26Co_Digital%20Ads.jpg"
+      ],
+      "category": [
+        "BI & CI",
+        "Package",
+        "WEB"
+      ],
+      "year": "",
+      "tags": [
+        "BI & CI",
+        "Package",
+        "WEB"
+      ],
+      "client": "Yarra & Co",
+      "role": "",
+      "duration": "",
+      "tools": [],
+      "challenges": "",
+      "solutions": "",
+      "results": ""
     },
     {
       "id": 2,
