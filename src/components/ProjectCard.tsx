@@ -36,7 +36,7 @@ function ProjectCard({ project, eager = false }: ProjectCardProps): React.JSX.El
       <a href={`/project/${project.slug}`} className='project-link' aria-labelledby={`title-${project.slug}`}>
         <div className='project-cover' onPointerEnter={startHoverPreview}>
           {project.imageUrl ? (
-            <img src={project.imageUrl} alt='' loading={eager ? 'eager' : 'lazy'} decoding='async' />
+            <img src={project.imageUrl} alt='' loading={eager ? 'eager' : 'lazy'} decoding='async' style={{ viewTransitionName: `cover-${project.slug}` }} />
           ) : (
             <span>Image coming soon</span>
           )}

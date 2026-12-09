@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import { flushSync } from 'react-dom';
 import ProjectCard from './ProjectCard';
 import { projects } from '../data/portfolio-data';
 
@@ -11,6 +12,13 @@ function Projects(): React.JSX.Element {
   const [category, setCategory] = useState('All');
   const [view, setView] = useState<'grid' | 'index'>('grid');
   const preview = useRef<HTMLImageElement>(null);
+
+  // Animate layout and filter changes with the View Transitions API where supported.
+  function transition(update: () => void) {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!document.startViewTransition || reduced) return update();
+    document.startViewTransition(() => flushSync(update));
+  }
 
   function showPreview(image: string) {
     if (!preview.current || !image) return;
@@ -30,7 +38,7 @@ function Projects(): React.JSX.Element {
         <h2 className='section-title'>Selected work</h2>
         <div className='view-toggle' role='group' aria-label='Layout'>
           {(['grid', 'index'] as const).map((option) => (
-            <button key={option} type='button' aria-pressed={view === option} onClick={() => setView(option)}>
+            <button key={option} type='button' aria-pressed={view === option} onClick={() => transition(() => setView(option))}>
               {option === 'grid' ? 'Grid' : 'List'}
             </button>
           ))}
@@ -45,8 +53,10 @@ function Projects(): React.JSX.Element {
             aria-pressed={category === label}
             onClick={() => {
               if (category === label) return;
-              setCategory(label);
-              setShowAll(false);
+              transition(() => {
+                setCategory(label);
+                setShowAll(false);
+              });
             }}
           >
             {label}<sup>{countFor(label)}</sup>
