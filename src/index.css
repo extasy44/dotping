@@ -158,19 +158,19 @@ button { cursor: pointer; }
 
 .hero-top {
   display: grid;
-  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-  align-items: end;
-  gap: clamp(1.5rem, 5vw, 5rem);
+  gap: clamp(1.5rem, 3vw, 2.25rem);
 }
 
 .hero h1 {
-  font-size: clamp(3.25rem, 9vw, 7.5rem);
-  line-height: .9;
-  letter-spacing: -.045em;
+  max-width: 19ch;
+  font-size: clamp(2.5rem, 5.6vw, 4.5rem);
+  line-height: 1.04;
+  letter-spacing: -.025em;
+  text-wrap: balance;
 }
 
 .hero-intro {
-  max-width: 34ch;
+  max-width: 62ch;
   font-size: clamp(1.05rem, 1.5vw, 1.25rem);
   line-height: 1.5;
 }
@@ -592,7 +592,6 @@ body:has(.image-viewer[open]) { overflow: hidden; }
   .case-overview .case-label { position: static; }
   .case-description { margin-top: 1rem; }
   .case-images { grid-template-columns: 1fr; }
-  .hero-intro { max-width: 42ch; }
   .hero-reel {
     display: flex;
     margin-inline: calc(var(--gutter) * -1);

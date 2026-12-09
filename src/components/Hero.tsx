@@ -49,13 +49,13 @@ function Hero(): React.JSX.Element {
   return (
     <section id='hero' className='site-container hero'>
       <div className='hero-top'>
-        <h1>Jiyun Bang</h1>
+        <h1>Thoughtful design, driven by digital logic and craft.</h1>
         <div className='hero-intro'>
-          <p>Senior brand and digital designer with 12+ years across identity, websites, packaging and print.</p>
+          <p>Grounded in web fundamentals, digital marketing principles, and strong visual craft, I cut through the noise to deliver rational, purposeful outcomes across brand, digital, and physical spaces.</p>
           <p className='hero-status'>{contactInfo.location} · {contactInfo.availability}</p>
           <div className='hero-links'>
             <a className='text-link' href='#projects'>View selected work <span aria-hidden='true'>↓</span></a>
-            <a className='text-link' href={`mailto:${contactInfo.email}`}>Email Jiyun <span aria-hidden='true'>↗</span></a>
+            <a className='text-link' href={`mailto:${contactInfo.email}`}>Get in touch <span aria-hidden='true'>↗</span></a>
           </div>
         </div>
       </div>
