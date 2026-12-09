@@ -1,9 +1,13 @@
 import { contactInfo, projects } from '../data/portfolio-data';
 
-const featured = projects
-  .filter((project) => project.imageUrl && project.year)
-  .sort((a, b) => Number(b.year) - Number(a.year))
-  .slice(0, 4);
+// Pinned projects lead the banner; the remaining slots fill with the newest projects by year.
+const pinnedSlugs = ['yarra-and-co', 'property-council-australia'];
+const hiddenSlugs = ['the-mall25'];
+const pinned = pinnedSlugs.flatMap((slug) => projects.find((project) => project.slug === slug) ?? []);
+const newest = projects
+  .filter((project) => project.imageUrl && project.year && !pinnedSlugs.includes(project.slug) && !hiddenSlugs.includes(project.slug))
+  .sort((a, b) => Number(b.year) - Number(a.year));
+const featured = [...pinned, ...newest].slice(0, 4);
 const clients = ['Property Council of Australia', 'Yarra & Co', 'Fischer Plastic Products', 'SlumberCare Bedding', 'First National Real Estate', 'SP Jain', 'MWorld'];
 
 function Hero(): React.JSX.Element {
