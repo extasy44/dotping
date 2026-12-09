@@ -59,11 +59,8 @@ button { cursor: pointer; }
 }
 
 .eyebrow {
-  color: var(--accent);
-  font-size: .75rem;
-  font-weight: 650;
-  letter-spacing: .13em;
-  text-transform: uppercase;
+  color: var(--muted);
+  font-size: .9rem;
 }
 
 .body-copy {
@@ -150,8 +147,12 @@ button { cursor: pointer; }
   font-weight: 550;
 }
 
-.site-header nav a:hover,
-.site-header nav a[aria-current] { color: var(--accent); }
+.site-header nav a:hover { color: var(--ink); }
+.site-header nav a[aria-current] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: .45em;
+}
 
 .hero {
   display: grid;
