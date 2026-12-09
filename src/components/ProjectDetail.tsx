@@ -18,10 +18,9 @@ function ProjectDetail({ project }: ProjectDetailProps): React.JSX.Element {
   const facts = [
     ['Client', project.client],
     ['Role', project.role],
-    ['Year', project.year],
     ['Duration', project.duration],
     ['Tools', project.tools.join(', ')],
-  ];
+  ].filter(([, value]) => value.trim());
 
   function openViewer(index: number) {
     setViewerIndex(index);
@@ -87,12 +86,28 @@ function ProjectDetail({ project }: ProjectDetailProps): React.JSX.Element {
           ))}
         </dl>
 
-        <div className='case-process'>
-          <div><h3>Challenge</h3><p>{project.challenges}</p></div>
-          <div><h3>Approach</h3><p>{project.solutions}</p></div>
-          <div><h3>Outcome</h3><p>{project.results}</p></div>
-        </div>
+        {(project.challenges || project.solutions || project.results) && (
+          <div className='case-process'>
+            {project.challenges && <div><h3>Challenge</h3><p>{project.challenges}</p></div>}
+            {project.solutions && <div><h3>Approach</h3><p>{project.solutions}</p></div>}
+            {project.results && <div><h3>Outcome</h3><p>{project.results}</p></div>}
+          </div>
+        )}
       </section>
+
+      {project.youtubeVideoId && (
+        <section className='section case-video' aria-labelledby='video-title'>
+          <h2 id='video-title' className='section-title'>Project video</h2>
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${project.youtubeVideoId}`}
+            title={`${project.title} project video`}
+            loading='lazy'
+            allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share'
+            allowFullScreen
+            referrerPolicy='strict-origin-when-cross-origin'
+          />
+        </section>
+      )}
 
       {images.length > 0 && (
         <dialog

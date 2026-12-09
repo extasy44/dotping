@@ -21,6 +21,7 @@ function ProjectCard({ project, eager = false }: ProjectCardProps): React.JSX.El
 
         <div className='project-caption'>
           <h3 id={`title-${project.slug}`}>{project.title}</h3>
+          {project.year && <span className='project-year'>{project.year}</span>}
           <p>{categories}</p>
         </div>
       </a>

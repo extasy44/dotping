@@ -10,6 +10,7 @@ export interface Project {
   longDescription: string;
   imageUrl: string;
   images: string[];
+  youtubeVideoId?: string;
   category: string | string[];
   year: string;
   tags: string[];
