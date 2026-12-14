@@ -1,5 +1,7 @@
 import { useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
+import Icon from './Icon';
+import { coverFor } from './covers';
 import ProjectCard from './ProjectCard';
 import { projects } from '../data/portfolio-data';
 
@@ -35,11 +37,14 @@ function Projects(): React.JSX.Element {
   return (
     <section id='projects' className='site-container section work-section'>
       <div className='work-heading'>
-        <h2 className='section-title'>Selected work</h2>
+        <div>
+          <p className='eyebrow'>01 / Portfolio</p>
+          <h2 className='section-title'>Selected work</h2>
+        </div>
         <div className='view-toggle' role='group' aria-label='Layout'>
           {(['grid', 'index'] as const).map((option) => (
             <button key={option} type='button' aria-pressed={view === option} onClick={() => transition(() => setView(option))}>
-              {option === 'grid' ? 'Grid' : 'List'}
+              <Icon name={option} /><span>{option === 'grid' ? 'Grid' : 'List'}</span>
             </button>
           ))}
         </div>
@@ -79,7 +84,7 @@ function Projects(): React.JSX.Element {
         >
           {displayed.map((project) => (
             <li key={project.id}>
-              <a href={`/project/${project.slug}`} onMouseEnter={() => showPreview(project.imageUrl)} onFocus={hidePreview}>
+              <a href={`/project/${project.slug}`} onMouseEnter={() => showPreview(coverFor(project))} onFocus={hidePreview}>
                 <span className='index-title'>{project.title}</span>
                 <span className='index-meta'>{[project.category].flat().join(' · ')}</span>
               </a>
@@ -98,7 +103,7 @@ function Projects(): React.JSX.Element {
           onClick={() => setShowAll(!showAll)}
         >
           {showAll ? 'Show fewer projects' : `View all ${filtered.length} projects`}
-          <span aria-hidden='true'>{showAll ? '↑' : '↓'}</span>
+          <Icon angle={showAll ? -90 : 90} />
         </button>
       )}
     </section>

@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
+import Icon from './Icon';
+import { coverFor } from './covers';
 import type { Project } from '../types/portfolio.types';
 
 interface ProjectCardProps {
@@ -36,14 +38,14 @@ function ProjectCard({ project, eager = false }: ProjectCardProps): React.JSX.El
       <a href={`/project/${project.slug}`} className='project-link' aria-labelledby={`title-${project.slug}`}>
         <div className='project-cover' onPointerEnter={startHoverPreview}>
           {project.imageUrl ? (
-            <img src={project.imageUrl} alt='' loading={eager ? 'eager' : 'lazy'} decoding='async' style={{ viewTransitionName: `cover-${project.slug}` }} />
+            <img src={coverFor(project)} alt='' loading={eager ? 'eager' : 'lazy'} decoding='async' style={{ viewTransitionName: `cover-${project.slug}` }} />
           ) : (
             <span>Image coming soon</span>
           )}
         </div>
 
         <div className='project-caption'>
-          <h3 id={`title-${project.slug}`}>{project.title}<span className='project-go' aria-hidden='true'> →</span></h3>
+          <h3 id={`title-${project.slug}`}>{project.title}<Icon angle={-45} /></h3>
           <p>{categories}</p>
         </div>
       </a>
@@ -70,7 +72,7 @@ function ProjectCard({ project, eager = false }: ProjectCardProps): React.JSX.El
             aria-pressed={preview === 'manual'}
             onClick={togglePreview}
           >
-            <span aria-hidden='true'>{preview === 'manual' ? '×' : '▶'}</span>
+            <Icon name={preview === 'manual' ? 'close' : 'play'} />
             {preview === 'manual' ? 'Close preview' : 'Preview'}
           </button>
         </div>

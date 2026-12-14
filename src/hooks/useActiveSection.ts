@@ -10,6 +10,12 @@ export function useActiveSection(): [string, (section: string) => void] {
   useEffect(() => {
     const handleScroll = (): void => {
       const sections = ['hero', 'projects', 'about', 'contact'];
+      // Short final sections can reach the bottom before reaching the sticky header.
+      if (document.getElementById('contact') &&
+          window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1) {
+        setActiveSection('contact');
+        return;
+      }
       const scrollPosition = window.scrollY + 100;
 
       for (const section of sections) {

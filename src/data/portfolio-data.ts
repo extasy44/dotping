@@ -86,6 +86,43 @@ export const projects = [
     results: "",
   },
   {
+    id: 34,
+    title: 'Click & Dry',
+    slug: 'click-and-dry',
+    youtubeVideoId: 'T9X71ygvMcY',
+    description:
+      'Brand, packaging, exhibition and digital design for Click&Dry™ Spray Dry Nozzles.',
+    longDescription:
+      'I designed a cohesive visual system for Click&Dry™ across its responsive digital platform, trade exhibition booths, product case packaging, technical brochures, catalogues, tutorial guides and out-of-home campaign visuals.',
+    imageUrl: 'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_Web%26%20Campaign.jpg',
+    images: [
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_Web%26%20Campaign.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_Exhibition_booth.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_China%20conference_Small_booth.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_Product_packaging.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_Brochure_packag.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_Product_catalog_portfolio.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_Tutorial_Package.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_OOH_Exhibition.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_OOH_Studio%20cut1.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_OOH_Studio%20cut2.jpg',
+      'https://d3qyzk1t4w1lja.cloudfront.net/Images/click-and-dry/CND_OOH_Studio%20cut3.jpg',
+    ],
+    category: ['BI & CI', 'Package', 'Printing', 'Signage', 'WEB'],
+    year: '2024',
+    tags: ['BI & CI', 'Package', 'Printing', 'Signage', 'WEB'],
+    client: 'Click&Dry™',
+    role: 'Brand & Digital Designer',
+    duration: '',
+    tools: ['Figma', 'Adobe Illustrator', 'Photoshop', 'InDesign'],
+    challenges:
+      'Translating complex spray dry nozzle engineering into clear, persuasive visuals across both digital platforms and physical trade exhibitions.',
+    solutions:
+      'Built a unified visual language pairing technical diagrams, product photography and clean layouts across web, print, packaging and large-format booth signage.',
+    results:
+      'A consistent global brand presence supporting international trade shows, product launches and digital lead generation.',
+  },
+  {
     id: 2,
     title: 'Fischer Storage Range Catalogue',
     slug: 'fischer-storage-range-catalogue',

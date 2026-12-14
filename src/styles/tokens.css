@@ -1,0 +1,59 @@
+@font-face {
+  font-family: Newsreader;
+  src: url('/fonts/newsreader-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: optional;
+}
+@font-face {
+  font-family: Newsreader;
+  src: url('/fonts/newsreader-latin-wght-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: optional;
+}
+@font-face {
+  font-family: 'DM Sans';
+  src: url('/fonts/dm-sans-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 1000;
+  font-display: optional;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 800;
+  font-display: optional;
+}
+:root {
+  color-scheme: light;
+  --surface-base: #f8f7f4;
+  --surface-elevated: #fffdf9;
+  --surface-accent: #edece6;
+  --ink: #14171a;
+  --muted: #525866;
+  --rule: #d9d9d3;
+  --field-border: #888982;
+  --brand-accent: #ab4024;
+  --brand-hover: #863019;
+  --available: #35745a;
+  --focus: color-mix(in srgb, var(--brand-accent) 20%, transparent);
+  --display: Newsreader, Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+  --hero-size: clamp(3rem, 5.35vw, 5.2rem);
+  --title-size: clamp(2.5rem, 4.3vw, 4rem);
+  --card-size: clamp(1.25rem, 1.8vw, 1.625rem);
+  --body-size: clamp(1rem, 1.3vw, 1.1875rem);
+  --meta-size: .75rem;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --gutter: clamp(1.125rem, 5vw, 5rem);
+  --section-space: clamp(3.5rem, 8vw, 7rem);
+  --header-height: 5rem;
+  --radius-outer: 12px;
+  --radius-inner: 8px;
+  --hairline: 1px solid var(--rule);
+}
