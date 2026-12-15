@@ -9,7 +9,7 @@ export default function Hero() {
       <div className='hero-top'>
         <div className='hero-intro'>
           <h1>Rational design, driven by purpose and craft.</h1>
-          <p className='body-copy'>Focusing on the core spirit of design, I strip away the unnecessary to solve problems with clarity and logic—bridging brand identity, UI/UX, and print.</p>
+          <p className='body-copy'>Grounded in web fundamentals, digital marketing principles, and strong visual craft, I cut through the noise to deliver rational, purposeful outcomes across brand, digital, and physical spaces.</p>
           <p className='hero-status'>{contactInfo.location} · {contactInfo.availability}</p>
           <div className='hero-links'>
             <a className='text-link' href='#projects'>View selected work <Icon angle={90} /></a>
